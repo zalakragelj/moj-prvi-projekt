@@ -5,4 +5,4 @@ To je moj prvi repozitorij na GitHubu, kjer se učim osnov upravljanja s kodo .
 -Kako urejati datoteke neposredno v spletnem vmesniku.
 -Kako shranjevati spremembe  (commite)
 ## O meni
-Zabavna dejstva o meni: nisem zanimiva!
+Zabavna dejstva o meni: nisem zanimiva!🤓
